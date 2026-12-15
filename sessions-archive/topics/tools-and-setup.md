@@ -38,3 +38,8 @@
 - הבנייה השבועית (`deb-account-tracker-log`, מצב weekly build) דורשת את ה-xlsx **על דיסק מקומי** (נתיבי `C:\Users\matan\OneDrive`/`Duke Dropbox`, `append_entry.py`). בסשן ענן, שרואה את דרופבוקס רק דרך הקונקטור, לא ניתן לקרוא/לכתוב xlsx — הוחלט לעצור ולא לאלתר; לפתוח Claude Desktop על המחשב ולומר "תעשה את העדכון השבועי". (2.9: סריקת כל מערכת הקבצים בענן — אין OneDrive/Dropbox/xlsx.) נוסחו חמש רשומות מתורגמות להדבקה ידנית כחלופה.
 - **סשן בדיקה `01NrEtk5`** נפתח (במצב acceptEdits) לבדוק אם הסקיל נטען בגרסה החדשה: סימן — `merged_range_containing` ב-`append_entry.py` (טיפול בתאים ממוזגים). הסשן נתקע על בקשת הרשאה (`get_file_metadata` לקובץ `_skill_sync_check.txt` בדרופבוקס); מתן אישר/היה צריך לאשר; נוצרה משימה מתוזמנת "בדיקת דוח סנכרון הסקיל" (trigger) לקרוא את הדוח ולמחוק אותו. התוצאה הסופית לא נקראה.
 - מוסכמה: סשן שרץ בענן דרך קונקטור כותב קבצי סטייג'ינג `/matan kandero/קבצי מעקב זמניים/YYYY-MM-DD_<cardio|endo>_<hospital>.txt` בפורמט `tracker/account/date/---`.
+
+## סשן 01SuyYVd (6.8.2026) — שינוי skill ה-logging ל-Dropbox ומגבלת xlsx
+- ה-skill `deb-account-tracker-log` עודכן: מצב logging כותב ישירות לדרופבוקס דרך connector (`create_file`) לתיקיית `/matan kandero/קבצי מעקב זמניים` (במקום OneDrive מקומי) — עובד מכל סשן כולל הפלאפון; מצב weekly build קורא ומוחק פתקים דרך `list_folder`/`fetch`/`delete`.
+- **מגבלה:** עריכת xlsx אפשרית רק ממחשב עם Dropbox מסונכרן מקומית (Claude Code/Desktop). הסיבות: (1) הדיסק המקומי לא נגיש לקונטיינר בענן; (2) ל-connector אין העלאת בינארי/עריכת xlsx במקום; `create_file` מקבל מחרוזת טקסט בלבד — xlsx יהיה פגום (גם base64 לא עוזר). 
+- 6.8: כבר קיים `2026-08-06_cardio_carmel.txt` שנוצר 12:16.
