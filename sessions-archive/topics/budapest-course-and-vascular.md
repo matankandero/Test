@@ -12,3 +12,6 @@
 ## ד"ר יעקב — שערי צדק כלי דם: ראה `../clients/shaarei-zedek.md`.
 
 ## הודעות מערכת: 28.10 "הודעה עם תשובה שלו לא הגיעה" — לא נשמר.
+
+## מחקרים שהוזכרו בקורס (25.10)
+כמעט כולם לא הוזכרו בשמם. **PEPCAD** — קצנוס אמר "סטנט פקליטקסל קורונרי ראשון נכשל והוסר" — **כנראה שיבוש; PEPCAD היא סדרת בלון paclitaxel קורונרי — לא לצטט.** **Cypher** — טכנולוגיית Selution "דומה מאוד"; Cordis הייתה חברת Cypher; "מחזור 20 שנה מ-Cypher דרך paclitaxel בחזרה ל-limus". **Absorb**→ scaffold ב-BTK (כנראה LIFE-BTK/Esprit; גם MOTIV/Reva). **RADCAR** (הקרדיולוג ההונגרי; רדיאלי מול פמורלי בקרוטיד; חסימת רדיאלי 3% — לאמת). קורונרי: סטנט sirolimus עדיף על paclitaxel (SIRTAX, ISAR-DIABETES, REALITY — תוספת שלי, לאמת); paclitaxel יותר דלקת; "רק RCT אחד ש-sirolimus לא נחות" (לא ברור איזה — לברר); בלון paclitaxel ראשון 2004 (Scheller, ISR). פיזיולוגיה: סף FFR פריפרי ~0.8 (FLOW-PAD); SYNTAX פונקציונלי; coronary flow reserve. רדיאלי: RIVAL, MATRIX (תוספת שלי). נוגדי קרישה: COMPASS (2.5 מ"ג x2; לא תוכנן ל-PTA), VOYAGER PAD, CAPRIE, "CLARITY" (לייסטר); השערה: SGLT2/GLP-1 משפיעים ב-mTOR ועשויים לשפר sirolimus. טכניקות CTO קורונריות ברגל: antegrade escalation, Stingray, CART/reverse CART, retrograde collaterals, Carlino, HDR. **רלוונטי לקרדיו:** Cypher⇄Selution; "אם sirolimus עדיף בסטנטים — למה לחזור ל-paclitaxel בבלון".
