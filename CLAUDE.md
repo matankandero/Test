@@ -181,3 +181,8 @@ there expired** (the Meir stent and this one), in each case because the consumpt
 booked out. So the expired-unit count in this report may be materially inflated. Before chasing
 an old expired item, have the warehouse or head nurse confirm it is physically there — and raise
 with logistics how consumption gets recorded at all.
+
+## Archive — cloud sessions (migrated 15.12.2026)
+Summaries of the old cloud-environment sessions, by client and topic, live in `sessions-archive/`
+(start at `sessions-archive/README.md`). They are history only — **this file and `state.md` stay the
+source of truth.** Coverage is partial (final answers per turn, not full transcripts); the README says what was not read.
