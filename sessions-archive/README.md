@@ -15,7 +15,7 @@
 חמשת הסשנים שרצו על המחשב (עדכון שבועי / דר מיכאיל / Dropbox) אינם כלולים — הם כבר בסביבת המחשב.
 
 ## לקוחות
-[הלל יפה](clients/hillel-yaffe.md) · [קפלן](clients/kaplan.md) · [שערי צדק](clients/shaarei-zedek.md) · [סורוקה](clients/soroka.md) · [מאיר](clients/meir.md) · [כרמל](clients/carmel.md) · [שמיר/אסף הרופא](clients/assaf-harofeh-shamir.md) · [הדסה](clients/hadassah.md) · [אחר](clients/other.md)
+[הלל יפה](clients/hillel-yaffe.md) · [קפלן](clients/kaplan.md) · [שערי צדק](clients/shaarei-zedek.md) · [סורוקה](clients/soroka.md) · [מאיר](clients/meir.md) · [כרמל](clients/carmel.md) · [שמיר/אסף הרופא](clients/assaf-harofeh-shamir.md) · [איכילוב](clients/ichilov.md) · [הדסה](clients/hadassah.md) · [אחר](clients/other.md)
 
 ## נושאים
 [קליני ותוכן מוצר](topics/clinical-and-product.md) · [בודפשט וכלי דם](topics/budapest-course-and-vascular.md) · [קפריסין + DeNovo](topics/cyprus-training-and-denovo.md) · [טפסי רופאי כלי דם](topics/vascular-surgeon-forms-2026-12.md) · [לוז ומשימות](topics/schedule-and-tasks.md) · [פתיחת מצגת שערי צדק 4.11](topics/presentation-shaarei-zedek-4.11-opening-analogies.md)  · [ביקורת מצגות 3.11](topics/presentation-review-2026-11-03.md) · [כלים, Dropbox והגדרות](topics/tools-and-setup.md)
