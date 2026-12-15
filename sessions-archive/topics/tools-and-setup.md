@@ -43,3 +43,12 @@
 - ה-skill `deb-account-tracker-log` עודכן: מצב logging כותב ישירות לדרופבוקס דרך connector (`create_file`) לתיקיית `/matan kandero/קבצי מעקב זמניים` (במקום OneDrive מקומי) — עובד מכל סשן כולל הפלאפון; מצב weekly build קורא ומוחק פתקים דרך `list_folder`/`fetch`/`delete`.
 - **מגבלה:** עריכת xlsx אפשרית רק ממחשב עם Dropbox מסונכרן מקומית (Claude Code/Desktop). הסיבות: (1) הדיסק המקומי לא נגיש לקונטיינר בענן; (2) ל-connector אין העלאת בינארי/עריכת xlsx במקום; `create_file` מקבל מחרוזת טקסט בלבד — xlsx יהיה פגום (גם base64 לא עוזר). 
 - 6.8: כבר קיים `2026-08-06_cardio_carmel.txt` שנוצר 12:16.
+
+## סשן 01PK1yfM (6.8.2026) — חסימת רשת ל-Dropbox API והגדרת סביבה
+- בקונטיינר היו כבר `DROPBOX_APP_KEY`, `DROPBOX_APP_SECRET`, `DROPBOX_REFRESH_TOKEN` (משתני סביבה — טקסט גלוי; אין secrets store אמיתי ב-Claude Code on the web), אך גישה ל-`api.dropboxapi.com`/`content.dropboxapi.com` נחסמה (403 policy denial). מדיניות הרשת של סביבה נקבעת לסשנים **חדשים** בלבד — שינוי לא חל על סשן רץ. הפתרון שהוצע: claude.ai/code → כפתור ☁️ → ⚙️ על הסביבה → Network access = Custom + Allowed domains: `api.dropbox.com`, `api.dropboxapi.com`, `content.dropboxapi.com` + לסמן package managers ברירת מחדל → לפתוח סשן חדש. יש למתן שתי סביבות: **Default** ו-**Duke**. (בסופו של דבר נפתר דרך ה-connector של Dropbox.)
+
+## סשן 011Z7c4b (15.7.2026) — "Cardio sizing matrix"
+לא נמצא קובץ "מטריצת מידות"/"sizing matrix" לקרדיו בדרופבוקס (תיקיית `/Duke Public/Cardio and Endo training/New Hire Training/Selution SLR` נחסמה בהרשאה); נדרש שם/נתיב מדויק. לא הושלם.
+
+## סשן 01ERWXLJ (11.8–25.8.2026) — מיזוג skills ל-main
+- 11.8: `main` מכיל את כל ארבעת ה-skills: `open-tasks` (כולל state עם ססיית 25.8 עם ארבל ותקציר מחקרים), `hospital-meeting-prep`, `kol-checklist`, `deb-account-tracker-log`. **שורש הבעיה תוקן:** open-tasks הורה לשמור עדכונים "בענף הסשן" ⇒ משימות הוסתרו בענפים; עודכן לדחוף ישירות ל-`main` עם משיכה לפני עריכה. ענפים ישנים נשארו (`claude/cardio-endo-open-tasks-eco91j`, `claude/hospital-meeting-prep-skill-fu7hvw`) — מחיקת ענפים מרוחקים נחסמת בסשן; למחוק מ-github.com/matankandero/Test/branches. נרשמה רשומת ארבל ובזן בדרופבוקס, ונקבעה תזכורת מתוזמנת לבוקר 25.8. 25.8: שתי ניסיונות אחרונים נכשלו ("out of usage credits").
