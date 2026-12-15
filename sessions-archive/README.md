@@ -6,8 +6,9 @@
 |---|---|
 | **נקרא במלואו** (+ תמלול נקי ב-`raw/`) | `01Fy5CVF` (שערי צדק+סורוקה), `01AzYD3D` (קפלן+כלים) |
 | **נקרא: כל התשובות הסופיות של כל התורות** (שרשרת מלאה עד תחילת הסשן) | `01RfX6US` — "Budapest": בודפשט 22–25.10, שערי צדק כלי דם, מאיר 25.10, קפריסין 10–13.11, DeNovo, זום סלע, שקף אנגלי 29.11 |
+| **נקרא: תשובות סופיות מלאות של הסשן:** `01HjC1Dk` (טפסי רופאי כלי דם 6.12; תורות מוקדמות יותר לא) |
 | **נקרא במלואו (קצרים):** `018Zqthj` (קפלן 8–9.7), `01L6qGv1` (הכנה למצגת קפלן 8.7 — נקרא 2 דפים, ייתכן שחסרה תחילתו), `01MAdUML` (שערי צדק 22.7 + כלים), `015iR7CQ` (רישומי 4.8/5.8/6.8; תחילתו נקראה רק כתשובות סופיות) | 
-| **נקרא חלקית — תשובות סופיות של התורות האחרונות; תורות מוקדמות לא נקראו** | `015pjP8V` (הלל יפה/TRANSFORM/לוז; נקרא 24.8–31.8, חסרות 7 תורות מ-17–24.8), `01LNUd3F` (חסרות תורות 7.9–20.11), `01YWqvjx`, `01BquLMZ`, `01HjC1Dk`, `012DHtAm`, `0126bRuX`, `01GSsq58`, `01ERWXLJ`, `01LA2NdW`, `01SuyYVd`, `011Z7c4b`, `01YDiHf8`, `01PK1yfM`, `01Taf58w`, `018Zqthj` |
+| **נקרא חלקית — תשובות סופיות של התורות האחרונות; תורות מוקדמות לא נקראו** | `015pjP8V` (הלל יפה/TRANSFORM/לוז; נקרא 24.8–31.8, חסרות 7 תורות מ-17–24.8), `01LNUd3F` (חסרות תורות 7.9–20.11), `01YWqvjx`, `01BquLMZ`, `012DHtAm`, `0126bRuX`, `01GSsq58`, `01ERWXLJ`, `01LA2NdW`, `01SuyYVd`, `011Z7c4b`, `01YDiHf8`, `01PK1yfM`, `01Taf58w`, `018Zqthj` |
 | **לא נקרא / נכשל** | `01BH9Auc` (נכשל — מכסת שימוש), `01L6qGv1`, `015UiFFA`, `01NrEtk5`, `01QjSZPG`, `01RWM4G9` |
 **לפני מחיקת הסביבה:** בסשנים מהקבוצה השנייה והשלישית עלולים להיות פרטים שלא הועברו. הסשנים שנותרו בלי קריאה עמוקה — רובם סשני כלים/Dropbox, אך כמה מכילים תוכן קליני (`01MAdUML` בחירת טיפול בעורקים כליליים; `018Zqthj` הערות מצגת קפלן; `01L6qGv1` מצגת קרדיולוגיה; `015iR7CQ` CTO היברידית).
 
@@ -17,7 +18,7 @@
 [הלל יפה](clients/hillel-yaffe.md) · [קפלן](clients/kaplan.md) · [שערי צדק](clients/shaarei-zedek.md) · [סורוקה](clients/soroka.md) · [מאיר](clients/meir.md) · [כרמל](clients/carmel.md) · [שמיר/אסף הרופא](clients/assaf-harofeh-shamir.md) · [הדסה/אחר](clients/other.md)
 
 ## נושאים
-[קליני ותוכן מוצר](topics/clinical-and-product.md) · [בודפשט וכלי דם](topics/budapest-course-and-vascular.md) · [קפריסין + DeNovo](topics/cyprus-training-and-denovo.md) · [לוז ומשימות](topics/schedule-and-tasks.md) · [כלים, Dropbox והגדרות](topics/tools-and-setup.md)
+[קליני ותוכן מוצר](topics/clinical-and-product.md) · [בודפשט וכלי דם](topics/budapest-course-and-vascular.md) · [קפריסין + DeNovo](topics/cyprus-training-and-denovo.md) · [טפסי רופאי כלי דם](topics/vascular-surgeon-forms-2026-12.md) · [לוז ומשימות](topics/schedule-and-tasks.md) · [כלים, Dropbox והגדרות](topics/tools-and-setup.md)
 
 ## תמלולים גולמיים נקיים
 `raw/` — תמלול משתמש/עוזר מלא של הסשנים שנקראו במלואם (תוצאות כלים מקוצרות, טקסט הסקילים המוטמע הושמט).
